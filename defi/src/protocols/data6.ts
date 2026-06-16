@@ -5358,7 +5358,7 @@ const data6: Protocol[] = [
     cmcId: null,
     category: "Gamified Mining",
     chains: ["Solana"],
-    module: "zinc/index.js",
+    module: "dummy.js",
     twitter: "zinc_cash",
     github: ["sphalerite-foundry"],
     dimensions: {
